@@ -9,6 +9,7 @@ env/
 .streamlit/secrets.toml
 
 datasets/
+annotations/
 *.avi
 *.mp4
 *.mov
@@ -21,6 +22,7 @@ datasets/
 
 outputs/*
 !outputs/clip_manifest.csv
+!outputs/week_02_clip_manifest.csv
 
 .ipynb_checkpoints/
 .vscode/
